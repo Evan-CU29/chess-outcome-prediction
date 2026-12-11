@@ -25,4 +25,4 @@ Once the model knows the Elo difference, adding the opening does not improve its
 
 ## AI use
 
-Claude assisted, which helped with debugging, cleaning, and choosing the models and steps. Claude also helped with advanced syntax and functions. The question, dataset, hypothesis, interpretation, modeling work, graphs, and regression are mine.
+Claude assisted with debugging, cleaning, and choosing the models and steps. Claude also helped with advanced syntax and functions. The question, dataset, hypothesis, interpretation, modeling work, graphs, and regression are mine. Claude also helped polish my raw code, which was choppy. 
