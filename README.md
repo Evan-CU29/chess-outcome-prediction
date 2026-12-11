@@ -6,7 +6,7 @@ Does a chess opening affect who wins, or is it mostly Elo? This project tests bo
 
 ## Results
 
-Logistic regression accuracy on a held-out 20% of games:
+Based on logistic regression accuracy, we see the following from a held-out 20% of games:
 
 | Model uses | Accuracy |
 |---|---|
@@ -17,7 +17,7 @@ Logistic regression accuracy on a held-out 20% of games:
 
 Once the model knows the Elo difference, adding the opening does not improve its predictions.
 
-## Run it
+## How to run:
 
 1. Download `games.csv` from the [Chess Game Dataset](https://www.kaggle.com/datasets/datasnaek/chess) into this folder.
 2. Run `pip install pandas matplotlib seaborn scikit-learn notebook`.
@@ -25,4 +25,4 @@ Once the model knows the Elo difference, adding the opening does not improve its
 
 ## AI use
 
-Built with Claude, which wrote most of the code and helped choose the models, graphs and cleaning steps. The question, dataset, hypothesis and interpretation are mine.
+Claude assisted, which helped with debugging, cleaning, and choosing the models and steps. Claude also helped with advanced syntax and functions. The question, dataset, hypothesis, interpretation, modeling work, graphs, and regression are mine.
