@@ -1,6 +1,6 @@
 # Chess Outcome Prediction
 
-Does a chess opening affect who wins, or is it mostly Elo? This project tests both on 18,225 Lichess games. It began as a final project for INFO 1998 at Cornell.
+Does a chess opening affect who wins, or is it mostly Elo? This project tests both on 18,225 Lichess games. 
 
 ![White's win rate by Elo difference for three openings](graph3.png)
 
